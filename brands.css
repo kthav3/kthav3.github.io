@@ -66,32 +66,33 @@ a:focus {
     width: 740px;
 }
 
-#identity {
-    position: absolute;
-    top: 610px;
+identity {
+    position: relative;
     left: 60px;
     width: 740px;
+    margin-top: 610px;
     border-top: 1px solid #b8afa4;
     padding-top: 15px;
 }
 
 #social {
-    position: absolute;
-    top: 960px;
+    position: relative;
     left: 60px;
     width: 740px;
+    margin-top: 50px;
     border-top: 1px solid #b8afa4;
     padding-top: 15px;
 }
 
 #experiences {
-    position: absolute;
-    top: 1310px;
+    position: relative;
     left: 60px;
     width: 740px;
+    margin-top: 50px;
     border-top: 1px solid #b8afa4;
     padding-top: 15px;
 }
+
 
 .number {
     color: #713d36;
@@ -101,10 +102,10 @@ a:focus {
 }
 
 #footer {
-    position: absolute;
-    top: 1680px;
+    position: relative;
     left: 60px;
     width: 740px;
+    margin-top: 50px;
     border-top: 1px solid #b8afa4;
     padding-top: 15px;
     padding-bottom: 40px;
